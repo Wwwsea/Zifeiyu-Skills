@@ -30,58 +30,51 @@
 
 在插件市场里搜索 superpowers
 
-![](../_attachments/img-3507fcd7.png)
 
-装好之后，每次新开会话，插件会自动把 `skills/using-superpowers/SKILL.md` 注入上下文。助手被要求在动手之前先找对应技能，不用记技能名，也不用手动点选。
+![](https://gitee.com/seaflows/picgo-bed-diagram/raw/master/image/202612021729480.png)
 
-验证方式：新开一个会话，说「做个一个工业场景数字大屏」。正常安装时，它会先走 brainstorming，问清楚你要什么，而不是直接写代码。
+装好之后，每次新开会话，插件会自动把 `skills/using-superpowers/SKILL.md` 注入上下文。助手被要求在动手之前先找对应技能，不用记技能名，也不用手动点选。
 
-![](../_attachments/img-dec25d4b.png)
+验证方式：新开一个会话，说「做个一个工业场景数字大屏」。正常安装时，它会先走 brainstorming，问清楚你要什么，而不是直接写代码。
 
-### GSD 安装使用
+![](https://gitee.com/seaflows/picgo-bed-diagram/raw/master/image/202612021729630.png)
 
-> **适合「目标、范围、验收标准已经明确，要稳定落地、拆阶段、控上下文、持续交付」**，主打执行、状态管理、分阶段落地。
->
-> 同一个项目可以接力用：Superpowers 出 spec → 切 GSD 按阶段开发。
 
-#### 1. 项目下安装 GSD
 
-在已经有项目代码的文件下输入：
+### GSD 安装使用：
+>**适合「目标、范围、验收标准已经明确，要稳定落地、拆阶段、控上下文、持续交付」**，主打执行、状态管理、分阶段落地。
+>同一个项目可以接力用：Superpowers 出 spec → 切 GSD 按阶段开发。
 
-```bash
-npx @opengsd/gsd-core@latest
-```
+#### 1. 项目下安装GSD
+在已经有项目代码的文件下输入：npx @opengsd/gsd-core@latest
+> ⚠  官方要求 Node.js 24+ 和 npm 10+
 
-> ⚠ 官方要求 Node.js 24+ 和 npm 10+
 
-![](../_attachments/img-3d897661.png)
+![](https://gitee.com/seaflows/picgo-bed-diagram/raw/master/image/202612021729552.png)
 
-#### 2. Agent 对话里执行 `/gsd-onboard`
+#### 2. agent对话里执行 `/gsd-onboard`
 
-存量仓库**首次接入** GSD 的完整引导流水线，自动按顺序跑：`gsd-map-codebase`（扫描代码库）→ 读取项目文档 → 初始化 GSD 规划文件 → 生成项目接入总结
+存量仓库==首次接入==GSD 的完整引导流水线，自动按顺序跑：`gsd-map-codebase`（扫描代码库）→ 读取项目文档 → 初始化 GSD 规划文件 → 生成项目接入总结
 
-![](../_attachments/img-e1a9c761.png)
+![](https://gitee.com/seaflows/picgo-bed-diagram/raw/master/image/202612021729139.png)
 
-#### 3. 映射已有代码库
+#### 3.映射已有代码库
+如果第二步执行失败，需要在执行这条命令 映射代码库
 
-如果第二步执行失败，需要在执行这条命令映射代码库
-
-![](../_attachments/img-302f5dcc.png)
+![](https://gitee.com/seaflows/picgo-bed-diagram/raw/master/image/202612021730695.png)
 
 #### 4. 迭代，规划新需求
 
 作用是生成 `PROJECT.md`、`ROADMAP.md`、需求清单，**问你「这一轮你要做什么功能」**
-
-![](../_attachments/img-1c49933f.png)
+![](https://gitee.com/seaflows/picgo-bed-diagram/raw/master/image/202612021729622.png)
 
 #### 5. 各阶段任务汇总
 
-![](../_attachments/img-8b1dc34c.png)
+![](https://gitee.com/seaflows/picgo-bed-diagram/raw/master/image/202612021730751.png)
 
 生成调研结果，和各阶段项目要求
-
 ![image.png](https://gitee.com/seaflows/picgo-bed-diagram/raw/master/image/202612021647055.png)
 
-#### 6. 后面 Agent 也是按照上面的生成的阶段表，`/gsd-discuss-phase 1` 后就自己去干活。。中间可能会需要人来 approve 或者 adjust，review
+#### 6. 后面agent也是按照上面的生成的阶段表，`/gsd-discuss-phase 1`后就自己去干活。。中间可能会需要人来approve或者adjust，review
+更多玩法见仓库🐈‍⬛：[GSD Core仓库介绍](https://github.com/open-gsd/gsd-core/blob/next/README.zh-CN.md)
 
-更多玩法见仓库🐈‍⬛：[GSD Core 仓库介绍](https://github.com/open-gsd/gsd-core/blob/next/README.zh-CN.md)
