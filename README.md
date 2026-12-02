@@ -30,51 +30,54 @@
 
 在插件市场里搜索 superpowers
 
+![](assets/images/202612021729480.webp)
 
-![](https://gitee.com/seaflows/picgo-bed-diagram/raw/master/image/202612021729480.png)
+装好之后，每次新开会话，插件会自动把 `skills/using-superpowers/SKILL.md` 注入上下文。助手被要求在动手之前先找对应技能，不用记技能名，也不用手动点选。
 
-装好之后，每次新开会话，插件会自动把 `skills/using-superpowers/SKILL.md` 注入上下文。助手被要求在动手之前先找对应技能，不用记技能名，也不用手动点选。
+验证方式：新开一个会话，说「做个一个工业场景数字大屏」。正常安装时，它会先走 brainstorming，问清楚你要什么，而不是直接写代码。
 
-验证方式：新开一个会话，说「做个一个工业场景数字大屏」。正常安装时，它会先走 brainstorming，问清楚你要什么，而不是直接写代码。
-
-![](https://gitee.com/seaflows/picgo-bed-diagram/raw/master/image/202612021729630.png)
-
-
+![](assets/images/202612021729630.webp)
 
 ### GSD 安装使用：
->**适合「目标、范围、验收标准已经明确，要稳定落地、拆阶段、控上下文、持续交付」**，主打执行、状态管理、分阶段落地。
->同一个项目可以接力用：Superpowers 出 spec → 切 GSD 按阶段开发。
+
+> **适合「目标、范围、验收标准已经明确，要稳定落地、拆阶段、控上下文、持续交付」**，主打执行、状态管理、分阶段落地。
+>
+> 同一个项目可以接力用：Superpowers 出 spec → 切 GSD 按阶段开发。
 
 #### 1. 项目下安装GSD
+
 在已经有项目代码的文件下输入：npx @opengsd/gsd-core@latest
+
 > ⚠  官方要求 Node.js 24+ 和 npm 10+
 
-
-![](https://gitee.com/seaflows/picgo-bed-diagram/raw/master/image/202612021729552.png)
+![](assets/images/202612021729552.webp)
 
 #### 2. agent对话里执行 `/gsd-onboard`
 
 存量仓库==首次接入==GSD 的完整引导流水线，自动按顺序跑：`gsd-map-codebase`（扫描代码库）→ 读取项目文档 → 初始化 GSD 规划文件 → 生成项目接入总结
 
-![](https://gitee.com/seaflows/picgo-bed-diagram/raw/master/image/202612021729139.png)
+![](assets/images/202612021729139.webp)
 
 #### 3.映射已有代码库
+
 如果第二步执行失败，需要在执行这条命令 映射代码库
 
-![](https://gitee.com/seaflows/picgo-bed-diagram/raw/master/image/202612021730695.png)
+![](assets/images/202612021730695.webp)
 
 #### 4. 迭代，规划新需求
 
 作用是生成 `PROJECT.md`、`ROADMAP.md`、需求清单，**问你「这一轮你要做什么功能」**
-![](https://gitee.com/seaflows/picgo-bed-diagram/raw/master/image/202612021729622.png)
+
+![](assets/images/202612021729622.webp)
 
 #### 5. 各阶段任务汇总
 
-![](https://gitee.com/seaflows/picgo-bed-diagram/raw/master/image/202612021730751.png)
+![](assets/images/202612021730751.webp)
 
 生成调研结果，和各阶段项目要求
-![image.png](https://gitee.com/seaflows/picgo-bed-diagram/raw/master/image/202612021647055.png)
+
+![image](assets/images/202612021647055.webp)
 
 #### 6. 后面agent也是按照上面的生成的阶段表，`/gsd-discuss-phase 1`后就自己去干活。。中间可能会需要人来approve或者adjust，review
-更多玩法见仓库🐈‍⬛：[GSD Core仓库介绍](https://github.com/open-gsd/gsd-core/blob/next/README.zh-CN.md)
 
+更多玩法见仓库🐈‍⬛：[GSD Core仓库介绍](https://github.com/open-gsd/gsd-core/blob/next/README.zh-CN.md)
