@@ -29,15 +29,15 @@
 
 #### storage-analyzer使用
 
-这里展示用的豆包，在使用前需要在插件库里确保已经正常加入`storage-analyzer`这个skill ![1264](file:///G:/AI/Zifeiyu-Skills/assets/images/555.webp) ![1263](file:///G:/AI/Zifeiyu-Skills/assets/images/444.webp)
+这里展示用的豆包，在使用前需要在插件库里确保已经正常加入`storage-analyzer`这个skill ![1264](assets/images/555.webp) ![1263](assets/images/444.webp)
 
-记得要在==工作模式==下，先敲出`/Storage Analyzer`选中对应的技能，后面再继续输入“帮我看看存储” 回车 ![1255](file:///G:/AI/Zifeiyu-Skills/assets/images/666.webp) ![1343](file:///G:/AI/Zifeiyu-Skills/assets/images/222.webp)
+记得要在==工作模式==下，先敲出`/Storage Analyzer`选中对应的技能，后面再继续输入“帮我看看存储” 回车 ![1255](assets/images/666.webp) ![1343](assets/images/222.webp)
 
 会自动打开网页 展示本次扫描的结果，报告里有将文件内容划分等级，标绿色的放心删，橙色和红色则需要自行判断，总之非常好用👍，一个月清理一回，便宜ai也能做到😀
 
-![1418](file:///G:/AI/Zifeiyu-Skills/assets/images/333.webp)
+![1418](assets/images/333.webp)
 
-![1415](file:///G:/AI/Zifeiyu-Skills/assets/images/777.webp)
+![1415](assets/images/777.webp)
 
 #### leader怎么用
 
@@ -50,7 +50,7 @@
 让 agent 自己跑这个项目
 ```
 
-产出是纯 Markdown，没有目标模式的 Agent 直接粘贴发送也一样用。想让它无人值守跑一整夜，发之前先把执行那边切到自动放行的权限模式。拿到任务书后推荐用规划强的模型出目标、执行强的模型跑长程（gpt6.1-sol 最推荐 性价比高）——具体模型按你的工具可用性选择。 ![](file:///G:/AI/Zifeiyu-Skills/assets/images/111.webp)
+产出是纯 Markdown，没有目标模式的 Agent 直接粘贴发送也一样用。想让它无人值守跑一整夜，发之前先把执行那边切到自动放行的权限模式。拿到任务书后推荐用规划强的模型出目标、执行强的模型跑长程（gpt6.1-sol 最推荐 性价比高）——具体模型按你的工具可用性选择。 ![](assets/images/111.webp)
 
 #### hv-analysis怎么用
 
@@ -66,15 +66,15 @@
 
 纵向追时间深度，横向追同期广度，最后交汇出判断。
 
-![](file:///G:/AI/Zifeiyu-Skills/assets/images/233.webp)
+![](assets/images/233.webp)
 
 提出问题大概站起来喝杯水的功夫（十分钟左右），这篇研究报告就写好了，这里提了“最近很火的AI概念REA”，感受回复🐧：
 
-![](file:///G:/AI/Zifeiyu-Skills/assets/images/244.webp)
+![](assets/images/244.webp)
 
 纵向分析里历史时间线非常清楚，什么时候诞生的，什么时候爆发的，有哪些关键节点。以及后面的横向节点，也是非常专业了，可以非常快速的理清跟一些同类概念的区别。最后的未来演进方向。
 
-比大多数报告来说，全面且易读😏 ![](file:///G:/AI/Zifeiyu-Skills/assets/images/255.webp) ![1559](file:///G:/AI/Zifeiyu-Skills/assets/images/266.webp) ![](file:///G:/AI/Zifeiyu-Skills/assets/images/277.webp)
+比大多数报告来说，全面且易读😏 ![](assets/images/255.webp) ![1559](assets/images/266.webp) ![](assets/images/277.webp)
 
 ### Superpowers 安装
 
@@ -84,13 +84,13 @@
 
 在插件市场里搜索 superpowers
 
-![](file:///G:/AI/Zifeiyu-Skills/assets/images/202612021729480.webp)
+![](assets/images/202612021729480.webp)
 
 装好之后，每次新开会话，插件会自动把 `skills/using-superpowers/SKILL.md` 注入上下文。助手被要求在动手之前先找对应技能，不用记技能名，也不用手动点选。
 
 验证方式：新开一个会话，说「做个一个工业场景数字大屏」。正常安装时，它会先走 brainstorming，问清楚你要什么，而不是直接写代码。
 
-![](file:///G:/AI/Zifeiyu-Skills/assets/images/202612021729630.webp)
+![](assets/images/202612021729630.webp)
 
 ### GSD 安装使用：
 
@@ -106,33 +106,33 @@
 
 > ⚠ 官方要求 Node.js 24+ 和 npm 10+
 
-![](file:///G:/AI/Zifeiyu-Skills/assets/images/202612021729552.webp)
+![](assets/images/202612021729552.webp)
 
 #### 2. agent对话里执行 `/gsd-onboard`
 
 存量仓库==首次接入==GSD 的完整引导流水线，自动按顺序跑：`gsd-map-codebase`（扫描代码库）→ 读取项目文档 → 初始化 GSD 规划文件 → 生成项目接入总结
 
-![](file:///G:/AI/Zifeiyu-Skills/assets/images/202612021729139.webp)
+![](assets/images/202612021729139.webp)
 
 #### 3.映射已有代码库
 
 如果第二步执行失败，需要在执行这条命令 映射代码库
 
-![](file:///G:/AI/Zifeiyu-Skills/assets/images/202612021730695.webp)
+![](assets/images/202612021730695.webp)
 
 #### 4. 迭代，规划新需求
 
 作用是生成 `PROJECT.md`、`ROADMAP.md`、需求清单，**问你「这一轮你要做什么功能」**
 
-![](file:///G:/AI/Zifeiyu-Skills/assets/images/202612021729622.webp)
+![](assets/images/202612021729622.webp)
 
 #### 5. 各阶段任务汇总
 
-![](file:///G:/AI/Zifeiyu-Skills/assets/images/202612021730751.webp)
+![](assets/images/202612021730751.webp)
 
 生成调研结果，和各阶段项目要求
 
-![image](file:///G:/AI/Zifeiyu-Skills/assets/images/202612021647055.webp)
+![image](assets/images/202612021647055.webp)
 
 #### 6. 后面agent也是按照上面的生成的阶段表，`/gsd-discuss-phase 1`后就自己去干活。。中间可能会需要人来approve或者adjust，review
 
@@ -168,7 +168,7 @@
 
 |                         生成的开发文档                         |                        生成的 issue                        |
 | :-----------------------------------------------------: | :-----------------------------------------------------: |
-| ![](file:///G:/AI/Zifeiyu-Skills/assets/images/882.png) | ![](file:///G:/AI/Zifeiyu-Skills/assets/images/881.png) |
+| ![](assets/images/882.png) | ![](assets/images/881.png) |
 
 3. to-tickests: 按照垂直切片来拆解任务,每个ticket都是一个==小型任务==，但是能从头跑到尾的完整闭环，同时明确标记出任务之间的阻塞依赖关系，拆解完成以后，每个ticket都刚好能塞进一个全新，干净的AI上下文窗口里面独立完成。
    也可以放到仓库**issue**里进行管理。
@@ -177,7 +177,7 @@
    
 5. 🌟improve-codabase-architecture ：【改进代码仓库的架构】，分析生成html页面，展示当前架构图，和优化后的架构图。再通过grilling/grill-me继续讨论架构设计。
 
-![](file:///G:/AI/Zifeiyu-Skills/assets/images/888.png)
+![](assets/images/888.png)
 （超级好用，直接感受）
 
 
@@ -190,7 +190,7 @@
 请基于你对我的了解，结合维果茨基的「最近发展区」理论，每天为我写一篇拓展我认知边界的文章。主动探索那些我尚未掌握、但经过适当引导和独立思考就能理解的知识，动态调整学习难度，通过案例、反问和跨学科联想，引导我深入思考，真正理解和内化知识，不断拓展我的认知边界。请为文章中的关键知识和观点附上真实、可核实的参考来源及链接。并参考以往的学习记录，避免重复推荐已经分享过的内容。最后，提出三个具体、可回答且非开放性的问题，检验我是否真正理解了所学知识的核心原理。
 ```
 
-![](file:///G:/AI/Zifeiyu-Skills/assets/images/883.png)
+![](assets/images/883.png)
 
 
 ### 感动成猪头的年终总结😭😭😭
